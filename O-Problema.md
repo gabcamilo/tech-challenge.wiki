@@ -1,4 +1,3 @@
-# O Problema
 
 Há uma lanchonete de bairro que está expandindo devido seu grande sucesso. Porém, com a
 expansão e sem um sistema de controle de pedidos, o atendimento aos clientes pode ser
