@@ -20,7 +20,7 @@ fast food, que é composto por uma série de dispositivos e interfaces que permi
 selecionar e fazer pedidos sem precisar interagir com um atendente, com as seguintes
 funcionalidades:
 
-## Pedido
+# Pedido
 
 - Os clientes são apresentados a uma interface de seleção na qual podem optar por se
 identificarem via CPF, se cadastrarem com nome, e-mail ou não se identificar, podendo
@@ -30,12 +30,12 @@ montar o combo na seguinte sequência, sendo todas elas opcionais:
     3. Bebida
 - Em cada etapa é exibido o nome, descrição e preço de cada produto.
 
-## Pagamento
+# Pagamento
 
 O sistema deverá possuir uma opção de pagamento integrada para MVP. A forma de
 pagamento oferecida será via **QRCode do Mercado Pago**.
 
-## Acompanhamento
+# Acompanhamento
 
 Uma vez que o pedido é confirmado e pago, ele é enviado para a cozinha para ser preparado.
 Simultaneamente deve aparecer em um monitor para o cliente acompanhar o progresso do seu
